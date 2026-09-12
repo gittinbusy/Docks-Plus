@@ -7,12 +7,12 @@
 <p align="center"><b>Extra docks, on every edge of your Mac.</b></p>
 
 <p align="center">
-  <a href="https://docksplus-site.vercel.app">Website</a> ·
+  <a href="https://docksplus.app">Website</a> ·
   <a href="https://jacobbower.lemonsqueezy.com/checkout/buy/d9c16a3d-2162-4927-8069-da3b643f78d1">Buy — $29 one-time</a>
 </p>
 
 <p align="center">
-  <a href="https://docksplus-site.vercel.app"><img src="assets/og.png" alt="Docks+ — four docks revealed on the edges of a Mac desktop"></a>
+  <a href="https://docksplus.app"><img src="assets/og.png" alt="Docks+ — four docks revealed on the edges of a Mac desktop"></a>
 </p>
 
 Your Mac has four edges — the Dock only uses one. Docks+ tucks extra docks
@@ -35,7 +35,7 @@ Everyday along the bottom, Create up top — or arrange them however you work.
 
 ## Get Docks+
 
-**[Download from the website →](https://docksplus-site.vercel.app)**
+**[Download from the website →](https://docksplus.app)**
 
 $29 one-time · macOS 14+ (Sonoma, Sequoia, Tahoe) · Apple silicon & Intel,
 native · Notarized by Apple · No subscription, no account, works offline
